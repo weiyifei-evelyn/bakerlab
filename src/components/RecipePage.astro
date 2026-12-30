@@ -5,6 +5,7 @@ import LangSwitch from './LangSwitch.astro';
 import ScaleTable from './ScaleTable.astro';
 import BakeInfo from './BakeInfo.astro';
 import Steps from './Steps.astro';
+import NoteText from './NoteText.astro';
 import { CATEGORY_KEY } from '../lib/category';
 import { stepsFingerprint } from '../lib/step-ticks';
 import type { Recipe } from '../lib/recipe-schema';
@@ -14,7 +15,7 @@ import { hasChinese } from '../lib/cjk';
 import { MESSAGES } from '../i18n/ui';
 import type { Lang } from '../i18n/ui';
 import { localePath } from '../i18n/path';
-import { recipeNotes, recipeSteps, recipeTitle, sourcePlatform } from '../i18n/recipe-text';
+import { recipeNotes, recipeReview, recipeSteps, recipeTitle, sourcePlatform } from '../i18n/recipe-text';
 
 interface Props {
   lang: Lang;
@@ -27,6 +28,7 @@ const photo = photoFor(id);
 const title = recipeTitle(recipe, lang);
 const steps = recipeSteps(recipe, lang);
 const notes = recipeNotes(recipe, lang);
+const review = recipeReview(recipe, lang);
 const source = recipe.source;
 const platform = source ? sourcePlatform(source, lang) : undefined;
 const author = source?.author;
@@ -105,7 +107,21 @@ const cat = CATEGORY_KEY[recipe.category];
               <aside class="sticky">
                 <span class="tape" aria-hidden="true"></span>
                 <h2>{m.notes}</h2>
-                <p>{notes}</p>
+                <NoteText text={notes} lang={lang} />
+              </aside>
+            )
+          }
+          {
+            review && (
+              <aside class="review">
+                <h2>
+                  <svg class="review-icon" width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M14.5 3.5l4 4L8 18H4v-4L14.5 3.5z" />
+                    <path d="M12.5 5.5l4 4" />
+                  </svg>
+                  {m.reviewHeading}
+                </h2>
+                <NoteText text={review} lang={lang} />
               </aside>
             )
           }

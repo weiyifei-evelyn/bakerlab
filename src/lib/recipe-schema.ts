@@ -127,6 +127,9 @@ export const recipeSchema = z
     steps_en: z.array(z.string().min(1)).min(1),
     notes: z.string().optional(),
     notes_en: z.string().min(1).optional(),
+    // 复盘笔记：这一批的问题和下次怎么改，和小贴士分开显示
+    review: z.string().optional(),
+    review_en: z.string().min(1).optional(),
   })
   .superRefine((r, ctx) => {
     if (r.steps_en.length !== r.steps.length) {
@@ -138,6 +141,9 @@ export const recipeSchema = z
     }
     if ([r.bake, r.steam, r.microwave].filter((m) => m !== undefined).length > 1) {
       ctx.addIssue({ code: 'custom', path: ['steam'], message: 'bake、steam、microwave 只能写一个' });
+    }
+    if (r.review !== undefined && r.review_en === undefined) {
+      ctx.addIssue({ code: 'custom', path: ['review_en'], message: '写了 review 就要写 review_en' });
     }
     if (r.notes !== undefined && r.notes_en === undefined) {
       ctx.addIssue({ code: 'custom', path: ['notes_en'], message: '写了 notes 就要写 notes_en' });
