@@ -2,7 +2,7 @@ import { z } from 'astro/zod';
 import { hasChinese } from './cjk';
 import { englishName } from './names';
 
-export const CATEGORIES = ['蛋糕', '吐司', '饼干', '其他'] as const;
+export const CATEGORIES = ['蛋糕', '面包面点', '饼干', '甜点', '饮品', '其他'] as const;
 
 const pos = () => z.number().positive();
 

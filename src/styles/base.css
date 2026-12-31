@@ -24,6 +24,8 @@
   --tape-cake: #f3b9c4;
   --tape-cookies: #f2c94c;
   --tape-bread: #e3c27d;
+  --tape-dessert: #c9b3e6;
+  --tape-drinks: #9fcbe0;
   --tape-other: #9db88d;
 
   /* 字体 */
@@ -49,6 +51,14 @@ html[lang='en'] {
 
 [data-cat='bread'] {
   --tape: var(--tape-bread);
+}
+
+[data-cat='dessert'] {
+  --tape: var(--tape-dessert);
+}
+
+[data-cat='drinks'] {
+  --tape: var(--tape-drinks);
 }
 
 [data-cat='other'] {

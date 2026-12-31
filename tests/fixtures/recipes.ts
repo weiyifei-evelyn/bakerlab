@@ -93,7 +93,7 @@ export const loafBread: Recipe = {
   ...base,
   title: '吐司测试',
   title_en: 'Loaf Test',
-  category: '吐司',
+  category: '面包面点',
   basis: { type: 'loaf', capacity: 450 },
   groups: [{ items: [{ name: '高筋面粉', grams: 270 }, { name: '水', grams: 180 }] }],
   bake: [{ tempC: 180, time: '35 分钟', time_en: '35 min' }],

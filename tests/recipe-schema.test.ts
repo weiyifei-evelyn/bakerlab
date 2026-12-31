@@ -24,6 +24,8 @@ describe('recipeSchema', () => {
   });
   it('rejects unknown category and incomplete rect basis', () => {
     expect(ok({ ...cookies, category: '甜品' })).toBe(false);
+    expect(ok({ ...cookies, category: '吐司' })).toBe(false);
+    expect(ok({ ...cookies, category: '甜点' })).toBe(true);
     expect(ok({ ...rectCake, basis: { type: 'rect', length: 20 } })).toBe(false);
   });
   it('accepts only http(s) source urls', () => {
