@@ -1,0 +1,66 @@
+title: 苹果派
+title_en: Apple Pie
+category: 其他
+added: 2026-12-31
+basis: { type: round, size: 6, unit: 寸 }
+groups:
+  - name: 派皮
+    name_en: Pie crust
+    items:
+      - { name: 中筋面粉, grams: 240, brand: King Arthur }
+      - { name: 黄油, grams: 145, note: 不用软化，冷的直接剪成小块, note_en: "No need to soften; cut it cold into small pieces" }
+      - { name: 细砂糖, grams: 16 }
+      - { name: 盐, grams: 2 }
+      - { name: 水, grams: 44, note: 最后分次加, note_en: "Added last, a little at a time" }
+  - name: 内馅
+    name_en: Filling
+    items:
+      - { name: 苹果, grams: 400, note: 去皮去核后的果肉；我用了 1 个黄苹果 + 3 个红苹果, note_en: "Peeled and cored weight; I used 1 yellow apple + 3 red apples" }
+      - { name: 黄油, grams: 25 }
+      - { name: 细砂糖, grams: 30, note: 喜欢甜可以多放, note_en: Add more if you like it sweeter }
+      - { name: 芭乐酱, grams: 10, brand: Trader Joe's Guava Spread }
+      - { name: 玉米淀粉, grams: 10, note: 和 20g 水调匀成淀粉水，勾芡用, note_en: "Mixed with the 20 g water into a slurry to thicken the filling" }
+      - { name: 水, grams: 20, note: 调淀粉水用, note_en: For the slurry }
+  - name: 刷面
+    name_en: Egg wash
+    items:
+      - { name: 鸡蛋, text: 1 个, text_en: 1 egg, note: 只刷蛋黄颜色更金黄, note_en: Brush with only the egg yolk for a deeper golden color }
+bake:
+  - { tempC: 200, time: 15 分钟, time_en: 15 min, note: 预烤空派皮，烤到微微上色, note_en: "Pre-bake the empty crust until lightly golden" }
+  - { tempC: 200, time: 50 分钟, time_en: 50 min, note: 填馅、编织好之后正式烤；先预热 10 分钟，颜色满意后盖锡纸, note_en: "The filled, latticed pie; preheat for 10 minutes first, and tent with foil once the color looks right" }
+steps:
+  - 做派皮：面粉、黄油、糖、盐称进一个大碗，水先不放。黄油不用提前软化，直接用刀或剪刀剪成小块。用手把黄油块在面粉里搓开、越搓越小，一直搓到整体像沙子一样、看不到黄油颗粒为止。
+  - 加水：44g 水不要一次全倒进去，留一点分次加，看面团状态调整，揉成团就停，不要过度揉。
+  - 冷藏：面团分成两等份（一份做派底、一份做上面的编织条），包上保鲜膜，冷藏 1 小时以上，也可以隔夜。
+  - 炒内馅：苹果去皮切成小块，果肉共 400g。25g 黄油和 30g 糖直接称进锅里，开最小火让黄油融化，搅拌让黄油和糖混合，继续小火加热到糖香出来、冒小泡泡。
+  - 加入苹果块，拌匀后转中大火。苹果会出水，偶尔翻炒就行，不用一直搅。再加入芭乐酱（10g）拌匀。
+  - 勾芡：炒到水分基本收干后，倒入提前搅匀的淀粉水（玉米淀粉 10g + 水 20g），炒匀就关火。勾芡是为了烤的时候派里不往外渗汁。
+  - 派底成型：取一份冷藏好的面团，先用擀面杖压一压，再擀成比模具稍大的一片。把模具倒扣在面皮上，沿模具边缘用切面刀切一圈。
+  - 把切好的面皮放进模具，在模具里压薄、压贴合（烤的时候会微微膨胀，所以压薄一点），边缘可以留得稍微高一点。用叉子在派底扎孔，防止烤的时候鼓得太高，也更入味。
+  - 预烤：空派皮用 200°C 烤 15 分钟，烤到微微上色。预烤能让脱模更容易。
+  - 填馅：炒好的苹果馅填进预烤好的派壳，填到和边缘一样高。
+  - 切编织条：另一份面团擀开，切成约 1cm 宽的长条，长度要比模具直径长。厚薄看喜好：薄一点更酥，厚一点更有口感，但要厚薄均匀。边角料可以重新擀开再用；面团太软就放冰箱稍微冷藏一下。
+  - 编织：先平行铺一层竖条；隔一条掀起一条，在中间横放一条，再把掀起的放下；然后掀起刚才在下面的那些条，再横放一条，放下。这样交替重复，间距保持均匀。
+  - 收边、刷蛋液：多余的条尾用手压断或用刮刀切掉，留一点长度；用手指把边缘压一压，让编织条和派底边缘粘合，防止烤后边缘翘起，也更好看。表面刷一层全蛋液；想颜色更金黄就只刷蛋黄。
+  - 烘烤：烤箱提前 200°C 预热 10 分钟，6 寸的派 200°C 烤 50 分钟。烤到颜色满意后盖上锡纸，防止上色过深。出炉后脱模。
+steps_en:
+  - "Make the crust: weigh the all-purpose flour, butter, granulated sugar and salt into a large bowl; hold off on the water for now. The butter doesn't need softening: cut it straight from the fridge into small pieces with a knife or kitchen shears. Rub the butter into the flour with your fingers, making the pieces smaller and smaller, until the whole mix looks like sand and you can't see any bits of butter."
+  - "Add the water: don't pour in all 44 g at once. Hold a little back and add it bit by bit, watching how the dough looks. Stop as soon as it comes together into a ball; don't overwork it."
+  - "Chill: divide the dough into two equal pieces (one for the bottom crust, one for the lattice strips), wrap them in plastic wrap and refrigerate for at least 1 hour, or overnight."
+  - "Cook the filling: peel the apples and cut them into small pieces, 400 g of fruit in total. Weigh the 25 g butter and 30 g granulated sugar straight into the pan. Melt the butter over the lowest heat, stirring to blend it with the sugar, and keep cooking on low until it smells of caramelizing sugar and small bubbles appear."
+  - "Add the apples, stir to coat, then turn the heat up to medium-high. The apples will release juice; just stir now and then, no need to stir constantly. Then stir in the guava spread (10 g)."
+  - "Thicken: once the liquid has mostly cooked off, pour in the slurry (10 g cornstarch + 20 g water, stirred together ahead of time), stir it in and turn off the heat. Thickening keeps juice from leaking out of the pie while it bakes."
+  - "Shape the bottom crust: take one piece of chilled dough, press it flat with a rolling pin, then roll it into a sheet a little larger than the pan. Turn the pan upside down on the dough and cut around its edge with a bench scraper."
+  - "Lay the cut dough in the pan and press it thin and snug against the pan (it puffs up a little in the oven, so keep it thin); the edge can stand a little higher. Prick the bottom all over with a fork so it doesn't puff up too much in the oven; this also helps the flavor soak in."
+  - "Pre-bake: bake the empty crust at 390°F (200°C) for 15 minutes, until lightly golden. Pre-baking makes it easier to get the pie out of the pan."
+  - "Fill: spoon the cooked apple filling into the pre-baked crust, level with the edge."
+  - "Cut the lattice strips: roll out the other piece of dough and cut it into strips about 3/8 inch (1 cm) wide, longer than the pan is across. Thickness is up to you: thinner is flakier, thicker has more bite, but keep them even. Re-roll the scraps to use them too; if the dough gets too soft, chill it in the fridge for a bit."
+  - "Weave: lay one set of strips side by side. Fold back every other strip, lay one strip across the middle, then fold the strips back down. Next fold back the strips that were underneath, lay another strip across, and fold them back down. Keep alternating, with even spacing."
+  - "Finish the edge and brush: press off the extra ends with your fingers or trim them with a scraper, leaving a little length. Press around the edge with your fingers so the strips stick to the bottom crust; this keeps the edge from lifting in the oven and looks neater. Brush the top with beaten egg; for a deeper golden color, use only the egg yolk."
+  - "Bake: preheat the oven to 390°F (200°C) for 10 minutes, then bake the 6-inch pie at 390°F (200°C) for 50 minutes. Once the color looks right, tent it with foil so it doesn't get too dark. Take it out of the pan after baking."
+notes: |
+  工具：6 寸蛋糕模、空气炸锅锡纸盒、方形模具都可以，不用专门的派模。用蛋糕模脱模也很顺滑。
+  怎么吃：趁热吃最香、最酥。
+notes_en: |
+  Equipment: a 6-inch cake pan, an air-fryer foil pan or a square pan all work; you don't need a pie dish. It comes out of a cake pan easily too.
+  Serving: best eaten warm, when it's most fragrant and flaky.

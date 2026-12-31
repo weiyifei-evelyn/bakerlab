@@ -45,6 +45,7 @@ export const INGREDIENTS_EN: Record<string, string> = {
   葡萄干: 'raisins',
   杏干: 'dried apricots',
   白法棍: 'white baguette',
+  苹果: 'apples',
 };
 
 /** 英文标准名 → 英文别名（用于搜索）。匹配时去掉空格并转小写。 */
