@@ -8,6 +8,7 @@ describe('MESSAGES', () => {
   });
   it('notebook redesign strings', () => {
     expect(MESSAGES.zh.notes).toBe('小贴士'); expect(MESSAGES.en.notes).toBe('Tips');
+    expect(MESSAGES.zh.reviewHeading).toBe('复盘笔记'); expect(MESSAGES.en.reviewHeading).toBe('Batch notes');
     expect(MESSAGES.zh.brandSub).toBe('烘焙笔记'); expect(MESSAGES.en.brandSub).toBe('baking notes');
     expect(MESSAGES.zh.stamp).toBe('做成功'); expect(MESSAGES.en.stamp).toBe('Tried & true');
     expect(MESSAGES.zh.clearTicks).toBe('清空打勾'); expect(MESSAGES.en.clearTicks).toBe('Clear checks');

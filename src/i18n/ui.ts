@@ -17,6 +17,7 @@ export interface Messages {
   adaptedFrom: string;
   steps: (n: number) => string;
   notes: string;
+  reviewHeading: string;
   brandSub: string;
   stamp: string;
   clearTicks: string;
@@ -84,6 +85,7 @@ const zh: Messages = {
   adaptedFrom: '改编自',
   steps: (n) => `步骤（${n} 步）`,
   notes: '小贴士',
+  reviewHeading: '复盘笔记',
   brandSub: '烘焙笔记',
   stamp: '做成功',
   clearTicks: '清空打勾',
@@ -157,6 +159,7 @@ const en: Messages = {
   adaptedFrom: 'Adapted from',
   steps: (n) => `Steps (${n})`,
   notes: 'Tips',
+  reviewHeading: 'Batch notes',
   brandSub: 'baking notes',
   stamp: 'Tried & true',
   clearTicks: 'Clear checks',

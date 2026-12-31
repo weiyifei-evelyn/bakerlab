@@ -1,0 +1,42 @@
+---
+import { noteBlocks, type NoteBlock } from '../lib/note-blocks';
+import type { Lang } from '../i18n/ui';
+
+interface Props {
+  text: string;
+  lang: Lang;
+}
+const { text, lang } = Astro.props;
+const sep = lang === 'en' ? ': ' : '：';
+// 连续的列表项放进同一个 <ul>
+const parts: (NoteBlock | NoteBlock[])[] = [];
+for (const b of noteBlocks(text)) {
+  const last = parts.at(-1);
+  if (b.kind === 'item' && Array.isArray(last)) last.push(b);
+  else parts.push(b.kind === 'item' ? [b] : b);
+}
+---
+
+<div class="note-text">
+  {
+    parts.map((p) =>
+      Array.isArray(p) ? (
+        <ul>
+          {p.map((i) => (
+            <li>
+              {i.kind !== 'head' && i.label && <strong>{i.label + sep}</strong>}
+              {i.text}
+            </li>
+          ))}
+        </ul>
+      ) : p.kind === 'head' ? (
+        <p class="note-head">{p.text}</p>
+      ) : (
+        <p>
+          {p.label && <strong>{p.label + sep}</strong>}
+          {p.text}
+        </p>
+      ),
+    )
+  }
+</div>

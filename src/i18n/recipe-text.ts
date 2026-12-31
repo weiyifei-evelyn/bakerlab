@@ -14,6 +14,10 @@ export function recipeNotes(r: Recipe, lang: Lang): string | undefined {
   return lang === 'en' ? (r.notes_en ?? r.notes) : r.notes;
 }
 
+export function recipeReview(r: Recipe, lang: Lang): string | undefined {
+  return lang === 'en' ? (r.review_en ?? r.review) : r.review;
+}
+
 export function groupName(g: IngredientGroup, lang: Lang): string | undefined {
   return lang === 'en' ? (g.name_en ?? g.name) : g.name;
 }

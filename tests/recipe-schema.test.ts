@@ -41,6 +41,10 @@ describe('English fields', () => {
     expect(ok({ ...cookies, bake: [{ tempC: 165, time: '18 分钟' }] })).toBe(false);
     expect(ok({ ...cookies, basis: { type: 'count', count: 30, unit: '块' } })).toBe(false);
   });
+  it('accepts batch notes (review) only together with review_en', () => {
+    expect(ok({ ...cookies, review: '这次偏甜', review_en: 'A bit sweet this time' })).toBe(true);
+    expect(ok({ ...cookies, review: '这次偏甜' })).toBe(false);
+  });
   it('requires _en for note, text, notes and group name when present', () => {
     expect(ok(withItem({ name: '黄油', grams: 10, note: '软化' }))).toBe(false);
     expect(ok(withItem({ name: '柠檬汁', text: '几滴' }))).toBe(false);

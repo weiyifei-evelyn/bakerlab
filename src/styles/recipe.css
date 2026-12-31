@@ -38,6 +38,10 @@ html[lang='en'] .topbar .back {
   order: 3;
 }
 
+.review {
+  order: 4;
+}
+
 @media (min-width: 860px) {
   .recipe-grid {
     display: grid;
@@ -51,7 +55,8 @@ html[lang='en'] .topbar .back {
   }
 
   .col-right,
-  .sticky {
+  .sticky,
+  .review {
     order: 0;
   }
 }
@@ -224,9 +229,66 @@ html[lang='en'] .sticky h2 {
   font-weight: 600;
 }
 
-.sticky p {
-  margin: 0;
-  white-space: pre-line;
+/* 小贴士、复盘笔记里的文字：小标题加粗，列表用圆点 */
+.note-text p {
+  margin: 0 0 6px;
+}
+
+.note-text .note-head {
+  margin: 12px 0 4px;
+  font-weight: 700;
+}
+
+.note-text ul {
+  list-style: none;
+  margin: 0 0 6px;
+  padding-left: 14px;
+}
+
+.note-text li {
+  position: relative;
+  margin-bottom: 5px;
+}
+
+.note-text li::before {
+  content: '·';
+  position: absolute;
+  left: -12px;
+  font-weight: 700;
+}
+
+.note-text strong {
+  font-weight: 700;
+}
+
+/* 复盘笔记：做这一批的记录和下次的改法，和小贴士分开 */
+.review {
+  position: relative;
+  margin: 34px 6px 0;
+  padding: 14px 16px 14px;
+  border: 1.5px solid #d5e0cc;
+  border-left: 4px solid var(--sage);
+  border-radius: 6px;
+  background: #f2f6ee;
+  transform: rotate(-0.8deg);
+  box-shadow: 0 6px 12px rgba(70, 90, 50, 0.12);
+  font-size: 14px;
+}
+
+.review h2 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 6px;
+  font-family: var(--hand);
+  font-weight: 400;
+  font-size: 26px;
+  line-height: 1.1;
+  color: #4d6a3f;
+}
+
+html[lang='en'] .review h2 {
+  font-weight: 600;
 }
 
 /* 换算条 */

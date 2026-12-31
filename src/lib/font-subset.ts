@@ -13,6 +13,7 @@ export const HAND_SELECTORS = [
   '.title',
   '.heat h2',
   '.sticky h2',
+  '.review h2',
   'table.cmp td.group',
   '.steps h2',
 ];
